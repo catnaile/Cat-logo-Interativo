@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nome": "Cult of the Lamb",
+    "genero": "Ação, Aventura, Indie, Estratégia",
+    "desc": "Crie seu próprio culto em uma terra de falsos profetas, aventurando-se por regiões misteriosas e diversas para criar uma comunidade fiel de Seguidores da floresta e para propagar sua Palavra e se tornar o único culto verdadeiro.",
+    "nota": "4.8",
+    "imagem": "img/img1.jpg"
+  },
+  {
+    "id": 2,
+    "nome": "Gris",
+    "genero": "Aventura, Indie",
+    "desc": "Gris é uma jovem esperançosa, perdida em seu próprio mundo, que lida com uma dolorosa experiência.",
+    "nota": "5.0",
+    "imagem": "img/img2.jpg"
+  },
+  {
+    "id": 3,
+    "nome": "Enigma do Medo",
+    "genero": "Ação, Aventura, Indie",
+    "desc": "Se torne Mia, uma detetive paranormal buscando por seu pai que desapareceu. Investigue e desvende os mistérios do Enigma do Medo, derrotando monstros assustadores em seu caminho.",
+    "nota": "5.0",
+    "imagem": "img/img3.jpg"
+  },
+  {
+    "id": 4,
+    "nome": "Hades",
+    "genero": "Ação, Indie, RPG",
+    "desc": "Desafie o deus dos mortos enquanto você batalha para sair do Submundo neste jogo roguelike dos mesmos criadores de Bastion, Transistor e Pyre.",
+    "nota": "4.9",
+    "imagem": "img/img4.jpg"
+  },
+  {
+    "id": 5,
+    "nome": "Papers, Please",
+    "genero": "Aventura, Indie",
+    "desc": "Congratulações.A loteria de outubro foi concluída. Seu nome foi selecionado.Compareça ao Ministério da Admissão no Posto da Fronteira de Grestin para relocação imediata.Um apartamento será providenciado para você e sua família em Grestin Leste.Glória à Arstotzka.",
+    "nota": "4.7",
+    "imagem": "img/img5.jpg"
+  },
+  {
+    "id": 6,
+    "nome": "Spiritfarer: Edição Farewell",
+    "genero": "Aventura, Indie, Simulação",
+    "desc": "Spiritfarer é um acolhedor jogo de gestão sobre a morte. És a timoneira do ferry dos mortos e terás de cuidar dos teus espíritos amigos, melhorar o teu ferry para explorar o mundo e guiar os espíritos até os libertares no pós-vida. Inclui o jogo base e três grandes atualizações de conteúdos.",
+    "nota": "4.5",
+    "imagem": "img/img6.jpg"
+  }
+]
